@@ -1,0 +1,100 @@
+---
+title: "IC-GP - Final Group Member Contribution Evaluation"
+author: "Kevin Bachez"
+date: today
+format:
+  html:
+    theme: cosmo
+    toc: true
+    embed-resources: true
+---
+
+# Group Member Evaluation
+
+## Student Information
+
+**Name:** Kevin Bachez
+
+**Date:** August 13, 2026
+
+**Group:** Group 2
+
+**Project:** Predicting Profitability, Returns, and Customer Value in Shopify Sales
+
+# Group Member Ratings
+
+| Member Name | Grade (%) | MVP |
+|---|---:|---|
+| Kevin Bachez (Self) | 100% | No |
+| Alexa Bueno | 100% | No |
+| Leeann Lewis-Waddell | 100% | Yes |
+| Ron Stephen Sabilla | 100% | No |
+| Brian Vuong | 100% | No |
+
+# Contribution Evaluations
+
+## Kevin Bachez — 100%
+
+I contributed consistently throughout the group project and completed the sections assigned to me. I worked on the Research Objectives, Analytics Objective 5 on Sales Trends and Seasonality, and the Recommendations for Businesses section.
+
+For Analytics Objective 5, I analyzed how sales performance changed over time and whether seasonal patterns differed across product categories. I worked with monthly revenue, quantity sold, order volume, month, quarter, and product category variables. I also contributed to comparing Linear Regression, Random Forest, and XGBoost models and interpreting the results.
+
+In addition to my assigned sections, I remained involved during the final stages of the project. I checked which analytics objectives were still missing, corrected the alignment between the Research Objectives and Analytics Objectives, and updated the Recommendations for Businesses section so that it reflected our final findings. I also communicated with the group during the final revisions and presentation preparation.
+
+I believe I earned a 100% contribution rating because I completed my assigned responsibilities, made necessary revisions, and remained actively involved in completing the final report and presentation.
+
+# Alexa Bueno — 100%
+
+Alexa contributed the Sample Characteristics and Key Findings sections of the final presentation. She also completed Analytics Objective 2, which focused on Customer Satisfaction.
+
+Her analysis examined customer ratings and evaluated whether product category, traffic source, discount percentage, and purchasing behavior were associated with customer satisfaction. Her section included data analysis, visualizations, model development, model evaluation, and interpretation of the results.
+
+There were technical rendering problems with the Analytics Objective 2 section close to the presentation time. However, Alexa continued working on the code and made several attempts to correct the issues so that her section could be included in the final presentation.
+
+I gave Alexa a 100% contribution rating because she completed meaningful assigned work and continued working to resolve the technical problems with her section.
+
+# Leeann Lewis-Waddell — 100% — MVP
+
+Leeann contributed the Population/Sample section and completed Analytics Objective 4, which focused on Customer Value and Retention.
+
+In addition to completing her individual sections, Leeann played a major role in coordinating the overall group project. She helped divide the introduction and conclusion sections among group members, pushed formatting revisions, reviewed the combined presentation, managed the GitHub version of the project, and coordinated the final submission.
+
+Leeann also helped troubleshoot several technical issues before the presentation. When sections were not rendering correctly, she worked on correcting the presentation and making sure the final slides could run properly. She also submitted the completed project for the group.
+
+I selected Leeann as the MVP because her contribution went beyond completing her individual assigned sections. Her coordination, formatting, troubleshooting, review, and submission work significantly helped the group successfully complete the final project.
+
+# Ron Stephen Sabilla — 100%
+
+Ron contributed the Problem Definition section of the introduction and completed Analytics Objective 1, which focused on Marketing Channels and Average Order Value.
+
+His work helped establish the main business problem examined in the project and analyzed how traffic source and product category were related to average order value. The analysis compared marketing channels and product categories to identify combinations associated with stronger order values.
+
+Ron also reviewed and updated his sections before the final submission and communicated with the group about the remaining Analytics Objectives and the readiness of the presentation.
+
+I gave Ron a 100% contribution rating because he completed his assigned responsibilities and contributed meaningful analysis to the final group project.
+
+# Brian Vuong — 100%
+
+Brian contributed the Importance of the Research section and the Limitations and Directions for Future Research section.
+
+He also completed Analytics Objective 3, which focused on Returns and Profitability. His analysis examined return risk using variables such as product category, discount percentage, shipping cost, and customer rating. His section included machine learning methods, model evaluation, interpretation, and discussion of the profitability impact of returned orders.
+
+Brian also contributed to the deployment portion of the project. He initially created a deployed model using a static GitHub page and later worked on converting the model to a Shiny application. He completed Analytics Objective 3 and added the Shiny application link to the appendix of the final project.
+
+I gave Brian a 100% contribution rating because he completed his assigned sections and contributed important technical modeling and deployment work to the project.
+
+# MVP Selection
+
+I selected **Leeann Lewis-Waddell as the MVP** of the group.
+
+While all group members completed meaningful portions of the project, Leeann contributed beyond her assigned Analytics Objective and introduction section. She helped coordinate assignments, reviewed and formatted the presentation, managed the GitHub project, troubleshot rendering problems, prepared the final presentation for use in class, and submitted the completed project.
+
+Her additional coordination and technical support significantly contributed to the group's ability to complete and present the final project successfully.
+
+# Overall Group Reflection
+
+Overall, I believe each member of Group 2 made a meaningful contribution to the final project. The project required us to divide several different responsibilities, including research objectives, machine learning analyses, visualizations, interpretation, business recommendations, model deployment, and presentation development.
+
+Each member was responsible for different sections, but we also communicated throughout the final stages of the project to identify missing sections, correct problems, and combine our work into one final presentation.
+
+Although we experienced some technical issues with rendering and combining the different Analytics Objectives, the group continued working together to address those problems. Based on the work completed and the communication shown throughout the final stages of the project, I believe each member fulfilled their responsibilities and earned a 100% contribution rating.
